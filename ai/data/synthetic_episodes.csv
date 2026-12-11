@@ -1,0 +1,301 @@
+record_id,data_origin,eligibility_status,activity_label,duration_seconds,motion_report_count_observed,motion_true_event_count_observed,motion_false_event_count_observed,seconds_to_first_true_motion,relay_source,ended_at,simulated_unused_motion_seconds
+SYN-0264,synthetic,eligible,Potentially Wasteful,529,14,9,5,2,automatic,2026-01-01T15:55:00+00:00,296
+SYN-0187,synthetic,eligible,Moderate,420,5,5,0,19,automatic,2026-01-01T21:35:00+00:00,171
+SYN-0206,synthetic,eligible,Potentially Wasteful,590,7,6,1,27,automatic,2026-01-01T01:25:00+00:00,390
+SYN-0257,synthetic,eligible,Potentially Wasteful,552,12,5,7,1,automatic,2026-01-01T14:10:00+00:00,502
+SYN-0001,synthetic,eligible,Efficient,132,5,1,4,7,automatic,2026-01-01T00:00:00+00:00,45
+SYN-0130,synthetic,eligible,Moderate,371,7,7,0,6,automatic,2026-01-01T07:20:00+00:00,103
+SYN-0119,synthetic,eligible,Moderate,241,10,7,3,5,automatic,2026-01-01T04:35:00+00:00,157
+SYN-0127,synthetic,eligible,Moderate,296,14,6,8,2,automatic,2026-01-01T06:35:00+00:00,95
+SYN-0051,synthetic,eligible,Efficient,158,3,2,1,21,automatic,2026-01-01T12:30:00+00:00,31
+SYN-0017,synthetic,eligible,Efficient,114,12,10,2,17,automatic,2026-01-01T04:00:00+00:00,48
+SYN-0072,synthetic,eligible,Efficient,92,8,1,7,19,automatic,2026-01-01T17:45:00+00:00,25
+SYN-0096,synthetic,eligible,Efficient,251,10,6,4,27,automatic,2026-01-01T23:45:00+00:00,17
+SYN-0043,synthetic,eligible,Efficient,183,16,12,4,12,automatic,2026-01-01T10:30:00+00:00,51
+SYN-0292,synthetic,eligible,Potentially Wasteful,257,14,8,6,13,automatic,2026-01-01T22:55:00+00:00,196
+SYN-0167,synthetic,eligible,Moderate,433,8,8,0,2,automatic,2026-01-01T16:35:00+00:00,152
+SYN-0235,synthetic,eligible,Potentially Wasteful,420,19,11,8,12,automatic,2026-01-01T08:40:00+00:00,222
+SYN-0074,synthetic,eligible,Efficient,202,8,3,5,28,automatic,2026-01-01T18:15:00+00:00,37
+SYN-0101,synthetic,eligible,Moderate,429,8,2,6,28,automatic,2026-01-01T00:05:00+00:00,138
+SYN-0274,synthetic,eligible,Potentially Wasteful,473,14,8,6,30,automatic,2026-01-01T18:25:00+00:00,393
+SYN-0142,synthetic,eligible,Moderate,402,6,5,1,15,automatic,2026-01-01T10:20:00+00:00,157
+SYN-0245,synthetic,eligible,Potentially Wasteful,582,11,4,7,20,automatic,2026-01-01T11:10:00+00:00,479
+SYN-0229,synthetic,eligible,Potentially Wasteful,648,9,7,2,15,automatic,2026-01-01T07:10:00+00:00,423
+SYN-0133,synthetic,eligible,Moderate,288,13,7,6,17,automatic,2026-01-01T08:05:00+00:00,106
+SYN-0204,synthetic,eligible,Potentially Wasteful,579,9,3,6,20,automatic,2026-01-01T00:55:00+00:00,407
+SYN-0038,synthetic,eligible,Efficient,161,11,10,1,2,automatic,2026-01-01T09:15:00+00:00,8
+SYN-0251,synthetic,eligible,Potentially Wasteful,686,14,10,4,22,automatic,2026-01-01T12:40:00+00:00,473
+SYN-0122,synthetic,eligible,Moderate,312,16,8,8,13,automatic,2026-01-01T05:20:00+00:00,120
+SYN-0263,synthetic,eligible,Potentially Wasteful,508,4,2,2,24,automatic,2026-01-01T15:40:00+00:00,239
+SYN-0177,synthetic,eligible,Moderate,223,5,5,0,1,automatic,2026-01-01T19:05:00+00:00,129
+SYN-0176,synthetic,eligible,Moderate,228,5,5,0,22,automatic,2026-01-01T18:50:00+00:00,107
+SYN-0032,synthetic,eligible,Efficient,275,10,3,7,0,automatic,2026-01-01T07:45:00+00:00,23
+SYN-0285,synthetic,eligible,Potentially Wasteful,291,6,1,5,25,automatic,2026-01-01T21:10:00+00:00,194
+SYN-0278,synthetic,eligible,Potentially Wasteful,555,5,4,1,30,automatic,2026-01-01T19:25:00+00:00,384
+SYN-0025,synthetic,eligible,Efficient,276,9,6,3,4,automatic,2026-01-01T06:00:00+00:00,42
+SYN-0210,synthetic,eligible,Potentially Wasteful,812,9,9,0,21,automatic,2026-01-01T02:25:00+00:00,576
+SYN-0139,synthetic,eligible,Moderate,392,10,3,7,5,automatic,2026-01-01T09:35:00+00:00,143
+SYN-0240,synthetic,eligible,Potentially Wasteful,378,6,1,5,25,automatic,2026-01-01T09:55:00+00:00,334
+SYN-0164,synthetic,eligible,Moderate,344,9,9,0,16,automatic,2026-01-01T15:50:00+00:00,173
+SYN-0077,synthetic,eligible,Efficient,230,12,11,1,30,automatic,2026-01-01T19:00:00+00:00,47
+SYN-0279,synthetic,eligible,Potentially Wasteful,489,14,11,3,20,automatic,2026-01-01T19:40:00+00:00,413
+SYN-0300,synthetic,eligible,Potentially Wasteful,616,13,7,6,23,automatic,2026-01-02T00:55:00+00:00,354
+SYN-0062,synthetic,eligible,Efficient,330,6,3,3,9,automatic,2026-01-01T15:15:00+00:00,51
+SYN-0016,synthetic,eligible,Efficient,239,8,4,4,22,automatic,2026-01-01T03:45:00+00:00,28
+SYN-0003,synthetic,eligible,Efficient,126,16,10,6,1,automatic,2026-01-01T00:30:00+00:00,52
+SYN-0069,synthetic,eligible,Efficient,254,19,11,8,10,automatic,2026-01-01T17:00:00+00:00,10
+SYN-0275,synthetic,eligible,Potentially Wasteful,370,17,12,5,6,automatic,2026-01-01T18:40:00+00:00,324
+SYN-0183,synthetic,eligible,Moderate,191,5,3,2,25,automatic,2026-01-01T20:35:00+00:00,134
+SYN-0068,synthetic,eligible,Efficient,197,10,10,0,19,automatic,2026-01-01T16:45:00+00:00,41
+SYN-0126,synthetic,eligible,Moderate,186,16,12,4,7,automatic,2026-01-01T06:20:00+00:00,117
+SYN-0224,synthetic,eligible,Potentially Wasteful,734,17,10,7,27,automatic,2026-01-01T05:55:00+00:00,552
+SYN-0007,synthetic,eligible,Efficient,55,9,3,6,10,automatic,2026-01-01T01:30:00+00:00,22
+SYN-0200,synthetic,eligible,Moderate,311,14,10,4,0,automatic,2026-01-02T00:50:00+00:00,116
+SYN-0004,synthetic,eligible,Efficient,83,7,4,3,16,automatic,2026-01-01T00:45:00+00:00,6
+SYN-0207,synthetic,eligible,Potentially Wasteful,461,14,7,7,9,automatic,2026-01-01T01:40:00+00:00,263
+SYN-0234,synthetic,eligible,Potentially Wasteful,519,16,10,6,20,automatic,2026-01-01T08:25:00+00:00,316
+SYN-0120,synthetic,eligible,Moderate,458,8,8,0,17,automatic,2026-01-01T04:50:00+00:00,163
+SYN-0157,synthetic,eligible,Moderate,332,11,3,8,30,automatic,2026-01-01T14:05:00+00:00,80
+SYN-0138,synthetic,eligible,Moderate,408,10,10,0,2,automatic,2026-01-01T09:20:00+00:00,177
+SYN-0218,synthetic,eligible,Potentially Wasteful,544,16,12,4,16,automatic,2026-01-01T04:25:00+00:00,259
+SYN-0226,synthetic,eligible,Potentially Wasteful,574,13,8,5,27,automatic,2026-01-01T06:25:00+00:00,351
+SYN-0071,synthetic,eligible,Efficient,253,7,3,4,14,automatic,2026-01-01T17:30:00+00:00,21
+SYN-0052,synthetic,eligible,Efficient,243,13,7,6,14,automatic,2026-01-01T12:45:00+00:00,32
+SYN-0213,synthetic,eligible,Potentially Wasteful,463,8,4,4,17,automatic,2026-01-01T03:10:00+00:00,407
+SYN-0100,synthetic,eligible,Efficient,263,11,6,5,13,automatic,2026-01-02T00:45:00+00:00,11
+SYN-0150,synthetic,eligible,Moderate,253,16,10,6,12,automatic,2026-01-01T12:20:00+00:00,64
+SYN-0231,synthetic,eligible,Potentially Wasteful,487,10,2,8,29,automatic,2026-01-01T07:40:00+00:00,232
+SYN-0270,synthetic,eligible,Potentially Wasteful,479,3,3,0,30,automatic,2026-01-01T17:25:00+00:00,390
+SYN-0239,synthetic,eligible,Potentially Wasteful,586,10,8,2,22,automatic,2026-01-01T09:40:00+00:00,505
+SYN-0286,synthetic,eligible,Potentially Wasteful,735,15,10,5,0,automatic,2026-01-01T21:25:00+00:00,584
+SYN-0209,synthetic,eligible,Potentially Wasteful,417,10,5,5,3,automatic,2026-01-01T02:10:00+00:00,226
+SYN-0244,synthetic,eligible,Potentially Wasteful,718,13,10,3,15,automatic,2026-01-01T10:55:00+00:00,493
+SYN-0289,synthetic,eligible,Potentially Wasteful,625,10,9,1,14,automatic,2026-01-01T22:10:00+00:00,410
+SYN-0085,synthetic,eligible,Efficient,92,4,2,2,17,automatic,2026-01-01T21:00:00+00:00,5
+SYN-0162,synthetic,eligible,Moderate,347,8,6,2,15,automatic,2026-01-01T15:20:00+00:00,64
+SYN-0188,synthetic,eligible,Moderate,235,7,4,3,8,automatic,2026-01-01T21:50:00+00:00,155
+SYN-0151,synthetic,eligible,Moderate,283,5,2,3,3,automatic,2026-01-01T12:35:00+00:00,152
+SYN-0288,synthetic,eligible,Potentially Wasteful,695,3,2,1,15,automatic,2026-01-01T21:55:00+00:00,396
+SYN-0212,synthetic,eligible,Potentially Wasteful,661,17,10,7,20,automatic,2026-01-01T02:55:00+00:00,446
+SYN-0065,synthetic,eligible,Efficient,322,11,9,2,1,automatic,2026-01-01T16:00:00+00:00,35
+SYN-0046,synthetic,eligible,Efficient,153,13,10,3,0,automatic,2026-01-01T11:15:00+00:00,6
+SYN-0241,synthetic,eligible,Potentially Wasteful,389,11,6,5,13,automatic,2026-01-01T10:10:00+00:00,209
+SYN-0076,synthetic,eligible,Efficient,217,18,10,8,0,automatic,2026-01-01T18:45:00+00:00,33
+SYN-0280,synthetic,eligible,Potentially Wasteful,548,6,1,5,7,automatic,2026-01-01T19:55:00+00:00,508
+SYN-0039,synthetic,eligible,Efficient,329,10,2,8,24,automatic,2026-01-01T09:30:00+00:00,51
+SYN-0092,synthetic,eligible,Efficient,216,10,7,3,8,automatic,2026-01-01T22:45:00+00:00,16
+SYN-0202,synthetic,eligible,Potentially Wasteful,692,10,10,0,24,automatic,2026-01-01T00:25:00+00:00,525
+SYN-0061,synthetic,eligible,Efficient,283,11,5,6,22,automatic,2026-01-01T15:00:00+00:00,21
+SYN-0009,synthetic,eligible,Efficient,234,7,2,5,27,automatic,2026-01-01T02:00:00+00:00,10
+SYN-0134,synthetic,eligible,Moderate,298,11,8,3,8,automatic,2026-01-01T08:20:00+00:00,156
+SYN-0113,synthetic,eligible,Moderate,292,12,11,1,9,automatic,2026-01-01T03:05:00+00:00,176
+SYN-0221,synthetic,eligible,Potentially Wasteful,568,14,12,2,27,automatic,2026-01-01T05:10:00+00:00,278
+SYN-0106,synthetic,eligible,Moderate,262,16,12,4,16,automatic,2026-01-01T01:20:00+00:00,169
+SYN-0042,synthetic,eligible,Efficient,289,12,4,8,24,automatic,2026-01-01T10:15:00+00:00,43
+SYN-0238,synthetic,eligible,Potentially Wasteful,639,8,7,1,24,automatic,2026-01-01T09:25:00+00:00,563
+SYN-0082,synthetic,eligible,Efficient,203,1,1,0,10,automatic,2026-01-01T20:15:00+00:00,32
+SYN-0195,synthetic,eligible,Moderate,197,2,2,0,5,automatic,2026-01-01T23:35:00+00:00,95
+SYN-0193,synthetic,eligible,Moderate,297,8,5,3,13,automatic,2026-01-01T23:05:00+00:00,148
+SYN-0233,synthetic,eligible,Potentially Wasteful,625,9,2,7,25,automatic,2026-01-01T08:10:00+00:00,516
+SYN-0058,synthetic,eligible,Efficient,82,6,4,2,13,automatic,2026-01-01T14:15:00+00:00,5
+SYN-0225,synthetic,eligible,Potentially Wasteful,515,16,9,7,11,automatic,2026-01-01T06:10:00+00:00,257
+SYN-0175,synthetic,eligible,Moderate,178,8,4,4,7,automatic,2026-01-01T18:35:00+00:00,97
+SYN-0227,synthetic,eligible,Potentially Wasteful,429,16,10,6,7,automatic,2026-01-01T06:40:00+00:00,277
+SYN-0255,synthetic,eligible,Potentially Wasteful,633,14,10,4,21,automatic,2026-01-01T13:40:00+00:00,506
+SYN-0060,synthetic,eligible,Efficient,122,7,7,0,12,automatic,2026-01-01T14:45:00+00:00,8
+SYN-0064,synthetic,eligible,Efficient,242,1,1,0,18,automatic,2026-01-01T15:45:00+00:00,52
+SYN-0298,synthetic,eligible,Potentially Wasteful,675,19,11,8,23,automatic,2026-01-02T00:25:00+00:00,587
+SYN-0099,synthetic,eligible,Efficient,142,14,10,4,1,automatic,2026-01-02T00:30:00+00:00,21
+SYN-0269,synthetic,eligible,Potentially Wasteful,480,16,12,4,20,automatic,2026-01-01T17:10:00+00:00,213
+SYN-0010,synthetic,eligible,Efficient,192,8,1,7,17,automatic,2026-01-01T02:15:00+00:00,27
+SYN-0149,synthetic,eligible,Moderate,278,6,5,1,18,automatic,2026-01-01T12:05:00+00:00,165
+SYN-0141,synthetic,eligible,Moderate,316,12,6,6,8,automatic,2026-01-01T10:05:00+00:00,119
+SYN-0172,synthetic,eligible,Moderate,181,15,12,3,10,automatic,2026-01-01T17:50:00+00:00,90
+SYN-0296,synthetic,eligible,Potentially Wasteful,572,18,10,8,9,automatic,2026-01-01T23:55:00+00:00,347
+SYN-0184,synthetic,eligible,Moderate,318,5,2,3,3,automatic,2026-01-01T20:50:00+00:00,133
+SYN-0248,synthetic,eligible,Potentially Wasteful,474,10,6,4,20,automatic,2026-01-01T11:55:00+00:00,218
+SYN-0026,synthetic,eligible,Efficient,319,2,2,0,27,automatic,2026-01-01T06:15:00+00:00,37
+SYN-0033,synthetic,eligible,Efficient,215,11,9,2,16,automatic,2026-01-01T08:00:00+00:00,51
+SYN-0121,synthetic,eligible,Moderate,184,10,8,2,25,automatic,2026-01-01T05:05:00+00:00,92
+SYN-0250,synthetic,eligible,Potentially Wasteful,654,5,2,3,12,automatic,2026-01-01T12:25:00+00:00,377
+SYN-0178,synthetic,eligible,Moderate,310,14,12,2,20,automatic,2026-01-01T19:20:00+00:00,131
+SYN-0166,synthetic,eligible,Moderate,285,19,12,7,20,automatic,2026-01-01T16:20:00+00:00,132
+SYN-0124,synthetic,eligible,Moderate,250,15,11,4,24,automatic,2026-01-01T05:50:00+00:00,94
+SYN-0083,synthetic,eligible,Efficient,150,15,11,4,5,automatic,2026-01-01T20:30:00+00:00,54
+SYN-0105,synthetic,eligible,Moderate,345,15,10,5,21,automatic,2026-01-01T01:05:00+00:00,146
+SYN-0123,synthetic,eligible,Moderate,425,10,3,7,14,automatic,2026-01-01T05:35:00+00:00,167
+SYN-0094,synthetic,eligible,Efficient,178,11,4,7,11,automatic,2026-01-01T23:15:00+00:00,35
+SYN-0197,synthetic,eligible,Moderate,345,16,12,4,22,automatic,2026-01-02T00:05:00+00:00,76
+SYN-0253,synthetic,eligible,Potentially Wasteful,240,17,10,7,26,automatic,2026-01-01T13:10:00+00:00,185
+SYN-0287,synthetic,eligible,Potentially Wasteful,435,3,1,2,23,automatic,2026-01-01T21:40:00+00:00,270
+SYN-0196,synthetic,eligible,Moderate,349,14,10,4,14,automatic,2026-01-01T23:50:00+00:00,162
+SYN-0276,synthetic,eligible,Potentially Wasteful,665,9,4,5,3,automatic,2026-01-01T18:55:00+00:00,408
+SYN-0158,synthetic,eligible,Moderate,312,18,10,8,24,automatic,2026-01-01T14:20:00+00:00,144
+SYN-0086,synthetic,eligible,Efficient,226,18,10,8,4,automatic,2026-01-01T21:15:00+00:00,7
+SYN-0293,synthetic,eligible,Potentially Wasteful,617,15,8,7,2,automatic,2026-01-01T23:10:00+00:00,532
+SYN-0254,synthetic,eligible,Potentially Wasteful,474,15,10,5,7,automatic,2026-01-01T13:25:00+00:00,327
+SYN-0230,synthetic,eligible,Potentially Wasteful,293,14,9,5,27,automatic,2026-01-01T07:25:00+00:00,199
+SYN-0165,synthetic,eligible,Moderate,158,10,4,6,15,automatic,2026-01-01T16:05:00+00:00,85
+SYN-0216,synthetic,eligible,Potentially Wasteful,500,15,9,6,2,automatic,2026-01-01T03:55:00+00:00,463
+SYN-0205,synthetic,eligible,Potentially Wasteful,878,9,2,7,11,automatic,2026-01-01T01:10:00+00:00,597
+SYN-0246,synthetic,eligible,Potentially Wasteful,576,5,5,0,28,automatic,2026-01-01T11:25:00+00:00,311
+SYN-0168,synthetic,eligible,Moderate,241,10,7,3,9,automatic,2026-01-01T16:50:00+00:00,98
+SYN-0282,synthetic,eligible,Potentially Wasteful,621,9,4,5,24,automatic,2026-01-01T20:25:00+00:00,481
+SYN-0028,synthetic,eligible,Efficient,294,11,10,1,12,automatic,2026-01-01T06:45:00+00:00,48
+SYN-0242,synthetic,eligible,Potentially Wasteful,410,15,9,6,18,automatic,2026-01-01T10:25:00+00:00,255
+SYN-0023,synthetic,eligible,Efficient,310,7,3,4,4,automatic,2026-01-01T05:30:00+00:00,46
+SYN-0258,synthetic,eligible,Potentially Wasteful,693,14,12,2,2,automatic,2026-01-01T14:25:00+00:00,477
+SYN-0297,synthetic,eligible,Potentially Wasteful,701,16,10,6,3,automatic,2026-01-02T00:10:00+00:00,413
+SYN-0290,synthetic,eligible,Potentially Wasteful,581,10,10,0,23,automatic,2026-01-01T22:25:00+00:00,438
+SYN-0179,synthetic,eligible,Moderate,453,2,2,0,18,automatic,2026-01-01T19:35:00+00:00,172
+SYN-0006,synthetic,eligible,Efficient,290,11,4,7,18,automatic,2026-01-01T01:15:00+00:00,46
+SYN-0155,synthetic,eligible,Moderate,140,14,7,7,3,automatic,2026-01-01T13:35:00+00:00,104
+SYN-0203,synthetic,eligible,Potentially Wasteful,687,16,8,8,20,automatic,2026-01-01T00:40:00+00:00,568
+SYN-0267,synthetic,eligible,Potentially Wasteful,596,5,2,3,15,automatic,2026-01-01T16:40:00+00:00,376
+SYN-0208,synthetic,eligible,Potentially Wasteful,755,9,9,0,14,automatic,2026-01-01T01:55:00+00:00,520
+SYN-0104,synthetic,eligible,Moderate,283,12,6,6,2,automatic,2026-01-01T00:50:00+00:00,153
+SYN-0147,synthetic,eligible,Moderate,356,16,12,4,24,automatic,2026-01-01T11:35:00+00:00,88
+SYN-0110,synthetic,eligible,Moderate,161,9,5,4,6,automatic,2026-01-01T02:20:00+00:00,131
+SYN-0277,synthetic,eligible,Potentially Wasteful,750,14,9,5,1,automatic,2026-01-01T19:10:00+00:00,532
+SYN-0081,synthetic,eligible,Efficient,194,2,1,1,20,automatic,2026-01-01T20:00:00+00:00,36
+SYN-0020,synthetic,eligible,Efficient,112,4,4,0,25,automatic,2026-01-01T04:45:00+00:00,54
+SYN-0118,synthetic,eligible,Moderate,266,3,3,0,28,automatic,2026-01-01T04:20:00+00:00,112
+SYN-0005,synthetic,eligible,Efficient,86,12,9,3,22,automatic,2026-01-01T01:00:00+00:00,43
+SYN-0112,synthetic,eligible,Moderate,286,16,9,7,25,automatic,2026-01-01T02:50:00+00:00,147
+SYN-0011,synthetic,eligible,Efficient,235,10,2,8,9,automatic,2026-01-01T02:30:00+00:00,12
+SYN-0266,synthetic,eligible,Potentially Wasteful,506,10,6,4,18,automatic,2026-01-01T16:25:00+00:00,244
+SYN-0019,synthetic,eligible,Efficient,164,16,11,5,26,automatic,2026-01-01T04:30:00+00:00,22
+SYN-0091,synthetic,eligible,Efficient,133,9,3,6,0,automatic,2026-01-01T22:30:00+00:00,20
+SYN-0144,synthetic,eligible,Moderate,119,4,1,3,6,automatic,2026-01-01T10:50:00+00:00,69
+SYN-0129,synthetic,eligible,Moderate,219,8,2,6,13,automatic,2026-01-01T07:05:00+00:00,80
+SYN-0265,synthetic,eligible,Potentially Wasteful,817,5,1,4,17,automatic,2026-01-01T16:10:00+00:00,585
+SYN-0273,synthetic,eligible,Potentially Wasteful,768,12,10,2,28,automatic,2026-01-01T18:10:00+00:00,524
+SYN-0098,synthetic,eligible,Efficient,247,2,1,1,28,automatic,2026-01-02T00:15:00+00:00,48
+SYN-0034,synthetic,eligible,Efficient,193,19,11,8,19,automatic,2026-01-01T08:15:00+00:00,11
+SYN-0045,synthetic,eligible,Efficient,168,5,4,1,10,automatic,2026-01-01T11:00:00+00:00,12
+SYN-0201,synthetic,eligible,Potentially Wasteful,374,11,11,0,24,automatic,2026-01-01T00:10:00+00:00,227
+SYN-0128,synthetic,eligible,Moderate,185,10,4,6,22,automatic,2026-01-01T06:50:00+00:00,78
+SYN-0186,synthetic,eligible,Moderate,351,15,8,7,9,automatic,2026-01-01T21:20:00+00:00,127
+SYN-0284,synthetic,eligible,Potentially Wasteful,615,4,3,1,21,automatic,2026-01-01T20:55:00+00:00,457
+SYN-0228,synthetic,eligible,Potentially Wasteful,818,6,1,5,23,automatic,2026-01-01T06:55:00+00:00,578
+SYN-0075,synthetic,eligible,Efficient,164,10,6,4,5,automatic,2026-01-01T18:30:00+00:00,9
+SYN-0066,synthetic,eligible,Efficient,108,4,3,1,19,automatic,2026-01-01T16:15:00+00:00,37
+SYN-0036,synthetic,eligible,Efficient,84,15,10,5,15,automatic,2026-01-01T08:45:00+00:00,54
+SYN-0055,synthetic,eligible,Efficient,276,9,3,6,5,automatic,2026-01-01T13:30:00+00:00,17
+SYN-0078,synthetic,eligible,Efficient,178,3,2,1,23,automatic,2026-01-01T19:15:00+00:00,13
+SYN-0053,synthetic,eligible,Efficient,117,12,11,1,1,automatic,2026-01-01T13:00:00+00:00,60
+SYN-0252,synthetic,eligible,Potentially Wasteful,373,17,11,6,8,automatic,2026-01-01T12:55:00+00:00,332
+SYN-0259,synthetic,eligible,Potentially Wasteful,529,18,12,6,5,automatic,2026-01-01T14:40:00+00:00,332
+SYN-0154,synthetic,eligible,Moderate,364,10,2,8,20,automatic,2026-01-01T13:20:00+00:00,145
+SYN-0102,synthetic,eligible,Moderate,261,5,5,0,22,automatic,2026-01-01T00:20:00+00:00,134
+SYN-0057,synthetic,eligible,Efficient,136,9,1,8,26,automatic,2026-01-01T14:00:00+00:00,56
+SYN-0012,synthetic,eligible,Efficient,273,13,10,3,22,automatic,2026-01-01T02:45:00+00:00,58
+SYN-0294,synthetic,eligible,Potentially Wasteful,416,12,10,2,2,automatic,2026-01-01T23:25:00+00:00,222
+SYN-0171,synthetic,eligible,Moderate,368,9,5,4,8,automatic,2026-01-01T17:35:00+00:00,106
+SYN-0135,synthetic,eligible,Moderate,394,7,1,6,10,automatic,2026-01-01T08:35:00+00:00,116
+SYN-0281,synthetic,eligible,Potentially Wasteful,380,10,2,8,6,automatic,2026-01-01T20:10:00+00:00,245
+SYN-0152,synthetic,eligible,Moderate,334,12,11,1,25,automatic,2026-01-01T12:50:00+00:00,150
+SYN-0198,synthetic,eligible,Moderate,281,17,9,8,15,automatic,2026-01-02T00:20:00+00:00,112
+SYN-0174,synthetic,eligible,Moderate,293,20,12,8,19,automatic,2026-01-01T18:20:00+00:00,122
+SYN-0073,synthetic,eligible,Efficient,122,10,2,8,6,automatic,2026-01-01T18:00:00+00:00,41
+SYN-0029,synthetic,eligible,Efficient,298,13,9,4,17,automatic,2026-01-01T07:00:00+00:00,29
+SYN-0111,synthetic,eligible,Moderate,310,15,8,7,14,automatic,2026-01-01T02:35:00+00:00,116
+SYN-0089,synthetic,eligible,Efficient,102,14,6,8,28,automatic,2026-01-01T22:00:00+00:00,20
+SYN-0030,synthetic,eligible,Efficient,95,12,11,1,21,automatic,2026-01-01T07:15:00+00:00,60
+SYN-0132,synthetic,eligible,Moderate,397,8,8,0,30,automatic,2026-01-01T07:50:00+00:00,173
+SYN-0262,synthetic,eligible,Potentially Wasteful,608,17,12,5,25,automatic,2026-01-01T15:25:00+00:00,427
+SYN-0237,synthetic,eligible,Potentially Wasteful,366,15,11,4,7,automatic,2026-01-01T09:10:00+00:00,216
+SYN-0215,synthetic,eligible,Potentially Wasteful,347,14,12,2,9,automatic,2026-01-01T03:40:00+00:00,195
+SYN-0107,synthetic,eligible,Moderate,339,12,6,6,22,automatic,2026-01-01T01:35:00+00:00,100
+SYN-0214,synthetic,eligible,Potentially Wasteful,425,15,8,7,3,automatic,2026-01-01T03:25:00+00:00,248
+SYN-0156,synthetic,eligible,Moderate,331,18,11,7,22,automatic,2026-01-01T13:50:00+00:00,116
+SYN-0125,synthetic,eligible,Moderate,456,11,8,3,8,automatic,2026-01-01T06:05:00+00:00,160
+SYN-0272,synthetic,eligible,Potentially Wasteful,400,14,7,7,11,automatic,2026-01-01T17:55:00+00:00,301
+SYN-0170,synthetic,eligible,Moderate,352,20,12,8,10,automatic,2026-01-01T17:20:00+00:00,105
+SYN-0114,synthetic,eligible,Moderate,327,5,2,3,21,automatic,2026-01-01T03:20:00+00:00,126
+SYN-0070,synthetic,eligible,Efficient,155,16,11,5,7,automatic,2026-01-01T17:15:00+00:00,21
+SYN-0021,synthetic,eligible,Efficient,260,6,5,1,6,automatic,2026-01-01T05:00:00+00:00,25
+SYN-0173,synthetic,eligible,Moderate,200,7,4,3,23,automatic,2026-01-01T18:05:00+00:00,76
+SYN-0013,synthetic,eligible,Efficient,62,14,11,3,24,automatic,2026-01-01T03:00:00+00:00,9
+SYN-0256,synthetic,eligible,Potentially Wasteful,667,12,11,1,28,automatic,2026-01-01T13:55:00+00:00,567
+SYN-0194,synthetic,eligible,Moderate,220,13,11,2,29,automatic,2026-01-01T23:20:00+00:00,75
+SYN-0232,synthetic,eligible,Potentially Wasteful,451,14,12,2,13,automatic,2026-01-01T07:55:00+00:00,414
+SYN-0040,synthetic,eligible,Efficient,108,18,11,7,30,automatic,2026-01-01T09:45:00+00:00,13
+SYN-0261,synthetic,eligible,Potentially Wasteful,606,7,3,4,29,automatic,2026-01-01T15:10:00+00:00,437
+SYN-0022,synthetic,eligible,Efficient,232,11,4,7,12,automatic,2026-01-01T05:15:00+00:00,41
+SYN-0153,synthetic,eligible,Moderate,184,14,6,8,13,automatic,2026-01-01T13:05:00+00:00,133
+SYN-0146,synthetic,eligible,Moderate,349,12,11,1,18,automatic,2026-01-01T11:20:00+00:00,77
+SYN-0199,synthetic,eligible,Moderate,188,10,10,0,28,automatic,2026-01-02T00:35:00+00:00,117
+SYN-0084,synthetic,eligible,Efficient,308,15,9,6,17,automatic,2026-01-01T20:45:00+00:00,52
+SYN-0185,synthetic,eligible,Moderate,375,13,10,3,24,automatic,2026-01-01T21:05:00+00:00,132
+SYN-0271,synthetic,eligible,Potentially Wasteful,385,9,8,1,3,automatic,2026-01-01T17:40:00+00:00,200
+SYN-0095,synthetic,eligible,Efficient,170,4,4,0,21,automatic,2026-01-01T23:30:00+00:00,24
+SYN-0041,synthetic,eligible,Efficient,154,13,5,8,27,automatic,2026-01-01T10:00:00+00:00,40
+SYN-0088,synthetic,eligible,Efficient,105,9,6,3,21,automatic,2026-01-01T21:45:00+00:00,55
+SYN-0117,synthetic,eligible,Moderate,243,18,12,6,15,automatic,2026-01-01T04:05:00+00:00,114
+SYN-0108,synthetic,eligible,Moderate,193,10,4,6,21,automatic,2026-01-01T01:50:00+00:00,98
+SYN-0097,synthetic,eligible,Efficient,181,14,6,8,12,automatic,2026-01-02T00:00:00+00:00,9
+SYN-0268,synthetic,eligible,Potentially Wasteful,390,13,10,3,20,automatic,2026-01-01T16:55:00+00:00,193
+SYN-0136,synthetic,eligible,Moderate,383,14,12,2,26,automatic,2026-01-01T08:50:00+00:00,146
+SYN-0295,synthetic,eligible,Potentially Wasteful,415,18,10,8,22,automatic,2026-01-01T23:40:00+00:00,245
+SYN-0024,synthetic,eligible,Efficient,184,18,12,6,28,automatic,2026-01-01T05:45:00+00:00,20
+SYN-0008,synthetic,eligible,Efficient,131,9,4,5,3,automatic,2026-01-01T01:45:00+00:00,22
+SYN-0163,synthetic,eligible,Moderate,299,10,5,5,8,automatic,2026-01-01T15:35:00+00:00,88
+SYN-0190,synthetic,eligible,Moderate,199,3,3,0,13,automatic,2026-01-01T22:20:00+00:00,131
+SYN-0249,synthetic,eligible,Potentially Wasteful,556,12,8,4,6,automatic,2026-01-01T12:10:00+00:00,398
+SYN-0018,synthetic,eligible,Efficient,206,10,3,7,12,automatic,2026-01-01T04:15:00+00:00,51
+SYN-0103,synthetic,eligible,Moderate,146,17,9,8,21,automatic,2026-01-01T00:35:00+00:00,116
+SYN-0283,synthetic,eligible,Potentially Wasteful,287,7,5,2,4,automatic,2026-01-01T20:40:00+00:00,256
+SYN-0145,synthetic,eligible,Moderate,208,12,10,2,7,automatic,2026-01-01T11:05:00+00:00,168
+SYN-0037,synthetic,eligible,Efficient,93,10,6,4,7,automatic,2026-01-01T09:00:00+00:00,6
+SYN-0223,synthetic,eligible,Potentially Wasteful,873,5,5,0,9,automatic,2026-01-01T05:40:00+00:00,584
+SYN-0291,synthetic,eligible,Potentially Wasteful,878,12,5,7,20,automatic,2026-01-01T22:40:00+00:00,582
+SYN-0002,synthetic,eligible,Efficient,120,13,12,1,21,automatic,2026-01-01T00:15:00+00:00,19
+SYN-0090,synthetic,eligible,Efficient,298,12,10,2,29,automatic,2026-01-01T22:15:00+00:00,60
+SYN-0087,synthetic,eligible,Efficient,127,5,1,4,11,automatic,2026-01-01T21:30:00+00:00,32
+SYN-0236,synthetic,eligible,Potentially Wasteful,622,9,9,0,19,automatic,2026-01-01T08:55:00+00:00,343
+SYN-0159,synthetic,eligible,Moderate,390,11,7,4,10,automatic,2026-01-01T14:35:00+00:00,122
+SYN-0140,synthetic,eligible,Moderate,230,12,7,5,6,automatic,2026-01-01T09:50:00+00:00,67
+SYN-0093,synthetic,eligible,Efficient,100,7,7,0,27,automatic,2026-01-01T23:00:00+00:00,15
+SYN-0015,synthetic,eligible,Efficient,284,16,11,5,5,automatic,2026-01-01T03:30:00+00:00,22
+SYN-0137,synthetic,eligible,Moderate,215,18,10,8,0,automatic,2026-01-01T09:05:00+00:00,120
+SYN-0014,synthetic,eligible,Efficient,93,5,4,1,12,automatic,2026-01-01T03:15:00+00:00,23
+SYN-0220,synthetic,eligible,Potentially Wasteful,568,11,9,2,12,automatic,2026-01-01T04:55:00+00:00,305
+SYN-0116,synthetic,eligible,Moderate,221,9,8,1,14,automatic,2026-01-01T03:50:00+00:00,66
+SYN-0143,synthetic,eligible,Moderate,119,9,6,3,20,automatic,2026-01-01T10:35:00+00:00,63
+SYN-0059,synthetic,eligible,Efficient,312,10,4,6,28,automatic,2026-01-01T14:30:00+00:00,36
+SYN-0189,synthetic,eligible,Moderate,216,6,3,3,5,automatic,2026-01-01T22:05:00+00:00,145
+SYN-0180,synthetic,eligible,Moderate,367,15,8,7,10,automatic,2026-01-01T19:50:00+00:00,97
+SYN-0056,synthetic,eligible,Efficient,288,5,4,1,14,automatic,2026-01-01T13:45:00+00:00,22
+SYN-0115,synthetic,eligible,Moderate,245,6,4,2,0,automatic,2026-01-01T03:35:00+00:00,100
+SYN-0247,synthetic,eligible,Potentially Wasteful,860,13,5,8,5,automatic,2026-01-01T11:40:00+00:00,592
+SYN-0080,synthetic,eligible,Efficient,223,8,4,4,16,automatic,2026-01-01T19:45:00+00:00,18
+SYN-0109,synthetic,eligible,Moderate,228,14,10,4,12,automatic,2026-01-01T02:05:00+00:00,109
+SYN-0260,synthetic,eligible,Potentially Wasteful,380,14,9,5,16,automatic,2026-01-01T14:55:00+00:00,283
+SYN-0054,synthetic,eligible,Efficient,233,5,2,3,6,automatic,2026-01-01T13:15:00+00:00,30
+SYN-0181,synthetic,eligible,Moderate,140,12,5,7,3,automatic,2026-01-01T20:05:00+00:00,84
+SYN-0160,synthetic,eligible,Moderate,325,6,2,4,28,automatic,2026-01-01T14:50:00+00:00,170
+SYN-0148,synthetic,eligible,Moderate,223,11,10,1,24,automatic,2026-01-01T11:50:00+00:00,108
+SYN-0027,synthetic,eligible,Efficient,120,13,11,2,25,automatic,2026-01-01T06:30:00+00:00,12
+SYN-0217,synthetic,eligible,Potentially Wasteful,384,9,8,1,20,automatic,2026-01-01T04:10:00+00:00,296
+SYN-0182,synthetic,eligible,Moderate,229,14,7,7,2,automatic,2026-01-01T20:20:00+00:00,166
+SYN-0211,synthetic,eligible,Potentially Wasteful,724,7,7,0,6,automatic,2026-01-01T02:40:00+00:00,458
+SYN-0063,synthetic,eligible,Efficient,77,18,10,8,1,automatic,2026-01-01T15:30:00+00:00,18
+SYN-0169,synthetic,eligible,Moderate,363,16,8,8,16,automatic,2026-01-01T17:05:00+00:00,145
+SYN-0031,synthetic,eligible,Efficient,205,16,11,5,3,automatic,2026-01-01T07:30:00+00:00,39
+SYN-0067,synthetic,eligible,Efficient,159,8,7,1,30,automatic,2026-01-01T16:30:00+00:00,9
+SYN-0191,synthetic,eligible,Moderate,388,5,5,0,7,automatic,2026-01-01T22:35:00+00:00,118
+SYN-0050,synthetic,eligible,Efficient,323,11,4,7,25,automatic,2026-01-01T12:15:00+00:00,51
+SYN-0222,synthetic,eligible,Potentially Wasteful,387,12,7,5,29,automatic,2026-01-01T05:25:00+00:00,216
+SYN-0048,synthetic,eligible,Efficient,206,10,2,8,7,automatic,2026-01-01T11:45:00+00:00,7
+SYN-0044,synthetic,eligible,Efficient,268,16,8,8,14,automatic,2026-01-01T10:45:00+00:00,47
+SYN-0047,synthetic,eligible,Efficient,69,5,4,1,28,automatic,2026-01-01T11:30:00+00:00,9
+SYN-0035,synthetic,eligible,Efficient,125,8,6,2,17,automatic,2026-01-01T08:30:00+00:00,17
+SYN-0243,synthetic,eligible,Potentially Wasteful,652,5,3,2,2,automatic,2026-01-01T10:40:00+00:00,530
+SYN-0079,synthetic,eligible,Efficient,149,9,5,4,19,automatic,2026-01-01T19:30:00+00:00,40
+SYN-0192,synthetic,eligible,Moderate,271,19,12,7,2,automatic,2026-01-01T22:50:00+00:00,97
+SYN-0131,synthetic,eligible,Moderate,412,7,7,0,27,automatic,2026-01-01T07:35:00+00:00,167
+SYN-0299,synthetic,eligible,Potentially Wasteful,541,11,8,3,13,automatic,2026-01-02T00:40:00+00:00,291
+SYN-0219,synthetic,eligible,Potentially Wasteful,711,14,7,7,15,automatic,2026-01-01T04:40:00+00:00,542
+SYN-0161,synthetic,eligible,Moderate,272,14,8,6,10,automatic,2026-01-01T15:05:00+00:00,118
+SYN-0049,synthetic,eligible,Efficient,300,12,4,8,4,automatic,2026-01-01T12:00:00+00:00,22

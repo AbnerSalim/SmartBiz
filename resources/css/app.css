@@ -1,0 +1,76 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    body { @apply bg-slate-50 text-slate-800 antialiased; }
+    h1, h2, h3, h4 { @apply tracking-tight; }
+    input, select { @apply min-h-11; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    :where(button, input, select, a):focus-visible { outline: 3px solid rgb(59 130 246 / .55); outline-offset: 2px; }
+    button:disabled { cursor: not-allowed; opacity: .58; box-shadow: none; transform: none; }
+    table { @apply min-w-full; }
+    th { @apply whitespace-nowrap; }
+}
+
+@layer components {
+    .app-sidebar { background: #122033; }
+    .app-mobile-nav { background: #122033; border-color: #26384c; padding-bottom: env(safe-area-inset-bottom); }
+    .app-shell main > section, .app-shell main > div.bg-white { border: 1px solid #e2e8f0; box-shadow: 0 1px 3px rgb(15 23 42 / .05); }
+    .app-shell main > footer { color: #94a3b8; }
+    .app-button { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold leading-5 transition duration-150 ease-out; }
+    .app-button-primary { @apply bg-blue-600 text-white shadow-sm hover:bg-blue-700 active:bg-blue-800; }
+    .app-button-secondary { @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-50 active:bg-slate-100; }
+    .app-button-neutral { @apply bg-slate-700 text-white hover:bg-slate-800 active:bg-slate-900; }
+    .dashboard-card { @apply flex min-h-36 flex-col justify-between rounded-xl border border-slate-200 bg-white p-5 shadow-sm; }
+    .dashboard-section { @apply mb-6 rounded-xl border border-slate-200 bg-white p-5 shadow-sm md:p-6; }
+    .section-heading { @apply text-lg font-semibold text-slate-900; }
+    .field-control { @apply w-full min-h-11 rounded-lg border border-slate-300 bg-white px-3 py-2.5 text-sm text-slate-800 shadow-sm transition-colors placeholder:text-slate-400 hover:border-slate-400 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 disabled:cursor-not-allowed disabled:bg-slate-100 disabled:text-slate-500; }
+    select.field-control { padding-right: 2.5rem; }
+    .schedule-time-input { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+    .app-sidebar nav a { @apply min-h-11 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors focus-visible:ring-2 focus-visible:ring-blue-300; }
+    .app-mobile-nav a { @apply min-h-16 transition-colors focus-visible:z-10 focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-blue-300; }
+    .settings-input-group-middle { min-width: 0; flex: 1 1 0%; border-radius: 0; }
+    .settings-input-group-start { min-width: 0; flex: 1 1 0%; border-top-right-radius: 0; border-bottom-right-radius: 0; }
+    .dashboard-flow { display: flex; flex-direction: column; gap: 0; }
+    .dashboard-status { order: 1; }
+    .dashboard-controls { order: 2; }
+    .dashboard-analytics-summary { order: 3; }
+    .dashboard-period-filter { order: 4; }
+    .dashboard-chart { order: 5; }
+    .dashboard-ai { order: 6; }
+    .dashboard-activity { order: 7; }
+    .lighting-control-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+    .lighting-schedule { border-top: 1px solid #e2e8f0; padding-top: 1.5rem; }
+}
+
+@media (max-width: 767px) {
+    .app-header { align-items: flex-start; }
+    .app-header form button { padding-inline: .7rem; }
+    .app-shell main { min-width: 0; padding-inline: 1rem; }
+    .app-shell main > section, .app-shell main > div.bg-white { max-width: 100%; }
+    .app-mobile-nav a { min-width: 0; }
+    table { font-size: .8125rem; }
+    .field-control { font-size: 16px; }
+    .dashboard-flow > * { min-width: 0; }
+    .overflow-x-auto { max-width: 100%; }
+    canvas { display: block; max-width: 100%; }
+}
+
+@media (min-width: 431px) and (max-width: 639px) {
+    .dashboard-status { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .dashboard-analytics-summary > div { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 768px) {
+    .lighting-control-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .lighting-schedule { border-top: 0; border-left: 1px solid #e2e8f0; padding-top: 0; padding-left: 1.5rem; }
+}

@@ -1,0 +1,128 @@
+{
+  "model_version": "lighting-activity-rf-v1",
+  "generated_at": "2026-12-11T02:39:44.385697+00:00",
+  "training_status": "trained",
+  "training_reason": null,
+  "raw_record_counts": {},
+  "episode_candidate_count": 300,
+  "eligible_episode_count": 300,
+  "excluded_unknown_episode_count": 0,
+  "ambiguous_relay_conflict_group_count": 0,
+  "unpaired_relay_record_count": 0,
+  "unknown_export_row_count": 0,
+  "excluded_reasons": {},
+  "class_distribution": {
+    "Efficient": 100,
+    "Moderate": 100,
+    "Potentially Wasteful": 100
+  },
+  "training_sample_count": 240,
+  "testing_sample_count": 60,
+  "evaluation": {
+    "accuracy": 0.6833333333333333,
+    "precision_macro": 0.7021116138763196,
+    "recall_macro": 0.6833333333333332,
+    "f1_macro": 0.6858597728162946,
+    "classification_report": {
+      "Efficient": {
+        "precision": 0.5769230769230769,
+        "recall": 0.75,
+        "f1-score": 0.6521739130434783,
+        "support": 20.0
+      },
+      "Moderate": {
+        "precision": 0.5882352941176471,
+        "recall": 0.5,
+        "f1-score": 0.5405405405405406,
+        "support": 20.0
+      },
+      "Potentially Wasteful": {
+        "precision": 0.9411764705882353,
+        "recall": 0.8,
+        "f1-score": 0.8648648648648649,
+        "support": 20.0
+      },
+      "accuracy": 0.6833333333333333,
+      "macro avg": {
+        "precision": 0.7021116138763196,
+        "recall": 0.6833333333333332,
+        "f1-score": 0.6858597728162946,
+        "support": 60.0
+      },
+      "weighted avg": {
+        "precision": 0.7021116138763197,
+        "recall": 0.6833333333333333,
+        "f1-score": 0.6858597728162946,
+        "support": 60.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        15,
+        5,
+        0
+      ],
+      [
+        9,
+        10,
+        1
+      ],
+      [
+        2,
+        2,
+        16
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "Efficient",
+      "Moderate",
+      "Potentially Wasteful"
+    ]
+  },
+  "feature_importance": [
+    {
+      "feature": "numeric__duration_seconds",
+      "importance": 0.5639210606613132
+    },
+    {
+      "feature": "numeric__seconds_to_first_true_motion",
+      "importance": 0.13651871251872075
+    },
+    {
+      "feature": "numeric__motion_true_event_count_observed",
+      "importance": 0.10980359667466591
+    },
+    {
+      "feature": "numeric__motion_report_count_observed",
+      "importance": 0.10616717060157421
+    },
+    {
+      "feature": "numeric__motion_false_event_count_observed",
+      "importance": 0.083589459543726
+    },
+    {
+      "feature": "categorical__relay_source_automatic",
+      "importance": 0.0
+    }
+  ],
+  "limitations": [
+    "Records are simulated and are not ESP32 observations.",
+    "Features are generated using simplified assumptions.",
+    "Evaluation results cannot establish real-world model accuracy.",
+    "Synthetic records must never be mixed with the real dataset."
+  ],
+  "reliability_note": "Rule-generated labels are policy-derived targets, not independently verified ground truth. No model metrics are reported unless a valid train/test evaluation runs.",
+  "training_class_distribution": {
+    "Efficient": 80,
+    "Moderate": 80,
+    "Potentially Wasteful": 80
+  },
+  "testing_class_distribution": {
+    "Efficient": 20,
+    "Moderate": 20,
+    "Potentially Wasteful": 20
+  },
+  "class_weight": null,
+  "random_state": 42,
+  "model_path": "ai\\synthetic_output\\models\\lighting-activity-rf-v1.joblib"
+}

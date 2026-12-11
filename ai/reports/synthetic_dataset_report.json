@@ -1,0 +1,23 @@
+{
+  "dataset_type": "synthetic",
+  "data_origin": "synthetic",
+  "generated_at": "2026-12-11T02:37:57.981185+00:00",
+  "random_seed": 42,
+  "total_records": 300,
+  "samples_per_class": 100,
+  "class_distribution": {
+    "Efficient": 100,
+    "Moderate": 100,
+    "Potentially Wasteful": 100
+  },
+  "label_generation_performed": true,
+  "synthetic_data_included": true,
+  "real_sensor_data_included": false,
+  "purpose": "Testing the Random Forest training and evaluation pipeline only.",
+  "limitations": [
+    "Records are simulated and are not ESP32 observations.",
+    "Features are generated using simplified assumptions.",
+    "Evaluation results cannot establish real-world model accuracy.",
+    "Synthetic records must never be mixed with the real dataset."
+  ]
+}

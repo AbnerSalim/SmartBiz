@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-12-11T02:28:05.670312+00:00",
+  "source_dataset": "storage\\app\\lighting-ai\\episodes.csv",
+  "prepared_dataset": "ai\\data\\real_episodes.csv",
+  "source_row_count": 0,
+  "prepared_row_count": 0,
+  "excluded_unknown_count": 0,
+  "excluded_invalid_label_count": 0,
+  "class_distribution": {
+    "Efficient": 0,
+    "Moderate": 0,
+    "Potentially Wasteful": 0
+  },
+  "label_generation_performed": false,
+  "synthetic_data_included": false,
+  "preparation_status": "no_eligible_records",
+  "note": "Only Laravel-exported eligible records with recognized labels were included. No labels were generated or modified.",
+  "separate_unknown_export_row_count": 119,
+  "source_summary": {
+    "dataset_version": "lighting-activity-v1",
+    "generated_at": "2026-12-11T09:25:47+08:00",
+    "raw_record_counts": {
+      "motion_events": 3322,
+      "relay_events": 237,
+      "device_settings": 1,
+      "energy_records": 3
+    },
+    "episode_candidate_count": 111,
+    "eligible_episode_count": 0,
+    "unknown_episode_count": 111,
+    "ambiguous_relay_conflict_group_count": 4,
+    "unpaired_relay_record_count": 4,
+    "unknown_export_row_count": 119,
+    "unknown_reason_counts": {
+      "ambiguous_relay_timestamp": 8,
+      "automatic_mode_not_verified_at_both_boundaries": 103,
+      "device_episode_id_missing": 103,
+      "episode_id_mismatch": 1,
+      "episode_lifecycle_active": 1,
+      "episode_timeout_snapshot_missing_or_inconsistent": 99,
+      "historical_schedule_unavailable": 4,
+      "historical_timeout_unavailable": 111,
+      "manual_intent_unverified": 50,
+      "motion_delivery_integrity_unverifiable": 111,
+      "no_motion_events_linked_to_episode": 4,
+      "non_automatic_episode": 54,
+      "off_state_without_open_episode": 4,
+      "open_episode": 1,
+      "relay_transition_delivery_integrity_unverifiable": 111,
+      "unknown_start_boundary": 4
+    },
+    "class_distribution": {
+      "Efficient": 0,
+      "Moderate": 0,
+      "Potentially Wasteful": 0
+    },
+    "label_thresholds_seconds": {
+      "efficient_max_unused_motion_seconds": 60,
+      "moderate_max_unused_motion_seconds": 180
+    },
+    "limitations": [
+      "No historical device-settings snapshots exist, so the current timeout and schedule were not applied to past episodes.",
+      "The Laravel project does not include ESP32 firmware source or motion-delivery audit records.",
+      "Failed motion HTTP requests can be lost; recorded motion events cannot establish complete telemetry coverage.",
+      "Failed relay HTTP requests can also leave unrecorded state changes; elapsed time between stored transitions is not verified physical ON time.",
+      "Motion timestamps are treated as server receipt times, not exact physical event times.",
+      "No unused-motion duration or activity label was generated without reliable telemetry and historical settings.",
+      "Energy records are daily estimates, not measured electrical consumption."
+    ]
+  }
+}

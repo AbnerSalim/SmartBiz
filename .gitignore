@@ -1,0 +1,68 @@
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+/.fleet
+/.idea
+/.nova
+/.phpunit.cache
+/.vscode
+/.zed
+/auth.json
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+Homestead.json
+Homestead.yaml
+Thumbs.db
+
+# Python virtual environments and cache
+.venv/
+venv/
+env/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+*.egg-info/
+
+# Laravel runtime and temporary files
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/pail/*
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# AI generated or private data
+/ai/data/real_episodes.csv
+
+# Specific documentation archive; SQL backups are not globally ignored
+AI_Documentation_Materials.zip
+
+# Accidental root-level Tinker/generated files
+/, 2026-12-01)
+/count())
+/count()])
+/get())
+/only(\['id'
+/toArray())
+
+# Local command backups
+/app/Console/Commands/PrepareLightingDataset.php.bak
+/app/Http/Controllers/Api/DeviceController.php.backup-20261210

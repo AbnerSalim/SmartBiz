@@ -1,0 +1,81 @@
+{
+    "evaluation_type": "independent_synthetic_test_evaluation",
+    "model_version": "lighting-activity-rf-v1",
+    "dataset_type": "synthetic_only",
+    "real_sensor_data_included": false,
+    "total_synthetic_records": 300,
+    "training_records_excluded_from_evaluation": 240,
+    "testing_sample_count": 60,
+    "class_labels": [
+        "Efficient",
+        "Moderate",
+        "Potentially Wasteful"
+    ],
+    "testing_class_distribution": {
+        "Efficient": 20,
+        "Moderate": 20,
+        "Potentially Wasteful": 20
+    },
+    "metrics": {
+        "accuracy": 0.6833333333333333,
+        "precision_macro": 0.7021116138763196,
+        "recall_macro": 0.6833333333333332,
+        "f1_macro": 0.6858597728162946
+    },
+    "classification_report": {
+        "Efficient": {
+            "precision": 0.5769230769230769,
+            "recall": 0.75,
+            "f1-score": 0.6521739130434783,
+            "support": 20.0
+        },
+        "Moderate": {
+            "precision": 0.5882352941176471,
+            "recall": 0.5,
+            "f1-score": 0.5405405405405406,
+            "support": 20.0
+        },
+        "Potentially Wasteful": {
+            "precision": 0.9411764705882353,
+            "recall": 0.8,
+            "f1-score": 0.8648648648648649,
+            "support": 20.0
+        },
+        "accuracy": 0.6833333333333333,
+        "macro avg": {
+            "precision": 0.7021116138763196,
+            "recall": 0.6833333333333332,
+            "f1-score": 0.6858597728162946,
+            "support": 60.0
+        },
+        "weighted avg": {
+            "precision": 0.7021116138763197,
+            "recall": 0.6833333333333333,
+            "f1-score": 0.6858597728162946,
+            "support": 60.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            15,
+            5,
+            0
+        ],
+        [
+            9,
+            10,
+            1
+        ],
+        [
+            2,
+            2,
+            16
+        ]
+    ],
+    "limitations": [
+        "Evaluation uses synthetic records only.",
+        "Results do not establish real-world model accuracy.",
+        "Results do not measure actual electricity savings.",
+        "Real ESP32 records were not used in this evaluation."
+    ]
+}

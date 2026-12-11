@@ -1,0 +1,67 @@
+{
+  "model_version": "lighting-activity-rf-v1",
+  "generated_at": "2026-12-11T02:18:16.022947+00:00",
+  "training_status": "not_trained",
+  "training_reason": "No eligible labeled episodes were exported; refusing to create training data or a model.",
+  "raw_record_counts": {
+    "motion_events": 3322,
+    "relay_events": 237,
+    "device_settings": 1,
+    "energy_records": 3
+  },
+  "episode_candidate_count": 111,
+  "eligible_episode_count": 0,
+  "excluded_unknown_episode_count": 111,
+  "ambiguous_relay_conflict_group_count": 4,
+  "unpaired_relay_record_count": 4,
+  "unknown_export_row_count": 119,
+  "excluded_reasons": {
+    "ambiguous_relay_timestamp": 8,
+    "automatic_mode_not_verified_at_both_boundaries": 103,
+    "device_episode_id_missing": 103,
+    "episode_id_mismatch": 1,
+    "episode_lifecycle_active": 1,
+    "episode_timeout_snapshot_missing_or_inconsistent": 99,
+    "historical_schedule_unavailable": 4,
+    "historical_timeout_unavailable": 111,
+    "manual_intent_unverified": 50,
+    "motion_delivery_integrity_unverifiable": 111,
+    "no_motion_events_linked_to_episode": 4,
+    "non_automatic_episode": 54,
+    "off_state_without_open_episode": 4,
+    "open_episode": 1,
+    "relay_transition_delivery_integrity_unverifiable": 111,
+    "unknown_start_boundary": 4
+  },
+  "class_distribution": {
+    "Efficient": 0,
+    "Moderate": 0,
+    "Potentially Wasteful": 0
+  },
+  "training_sample_count": 0,
+  "testing_sample_count": 0,
+  "evaluation": {
+    "accuracy": null,
+    "precision_macro": null,
+    "recall_macro": null,
+    "f1_macro": null,
+    "classification_report": null,
+    "confusion_matrix": null,
+    "confusion_matrix_labels": [
+      "Efficient",
+      "Moderate",
+      "Potentially Wasteful"
+    ]
+  },
+  "feature_importance": [],
+  "limitations": [
+    "No historical device-settings snapshots exist, so the current timeout and schedule were not applied to past episodes.",
+    "The Laravel project does not include ESP32 firmware source or motion-delivery audit records.",
+    "Failed motion HTTP requests can be lost; recorded motion events cannot establish complete telemetry coverage.",
+    "Failed relay HTTP requests can also leave unrecorded state changes; elapsed time between stored transitions is not verified physical ON time.",
+    "Motion timestamps are treated as server receipt times, not exact physical event times.",
+    "No unused-motion duration or activity label was generated without reliable telemetry and historical settings.",
+    "Energy records are daily estimates, not measured electrical consumption."
+  ],
+  "reliability_note": "Rule-generated labels are policy-derived targets, not independently verified ground truth. No model metrics are reported unless a valid train/test evaluation runs."
+}
